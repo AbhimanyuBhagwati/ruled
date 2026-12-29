@@ -1,0 +1,5 @@
+# made by Xcode and the scripts in Tools, and what Xcode remembers about the person who uses it
+build/
+xcuserdata/
+__pycache__/
+.DS_Store
